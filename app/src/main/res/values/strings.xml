@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">web bl</string>
+    <string name="label_jurusan">Jurusan:</string>
+    <string name="label_semester">Semester:</string>
+    <string name="semester_genap">Genap 2025/2026</string>
+    <string name="semester_gasal">Gasal 2025/2026</string>
+    <string name="agreement_text">Saya menyetujui data yang diinput</string>
+    <string-array name="jurusan_array">
+        <item>-- Pilih Jurusan --</item>
+        <item>Teknik Informatika</item>
+        <item>Sistem Informasi</item>
+        <item>Ilmu Komputer</item>
+    </string-array>
+</resources>
